@@ -16,13 +16,13 @@ Make an average and compare results
             Data		                         Game Manual                    Game automatic	    Comparison
  Serial:     ID:	        Map ID:	           Long Time:	      points:	   Long Time:	       points:	
    1	  315660712     Ex4_OOP_example1.csv	08/01/2019 17:00	54.0       08/01/2019 17:04	51.0 	Manual
-   2	  315660712	Ex4_OOP_example2.csv	08/01/2019 17:06	72.0	08/01/2019 17:09	71.6	Manual
-   3	  315660712     Ex4_OOP_example3.csv	08/01/2019 17:11	63.8	08/01/2019 17:15	61.2	Manual
-   4	  315660712     Ex4_OOP_example4.csv	08/01/2019 17:16	74.0	08/01/2019 17:19	81.2	Manual
-   5	  315660712     Ex4_OOP_example5.csv	08/01/2019 17:22	74.5	08/01/2019 17:27	81.2	Manual
-   6	  315660712     Ex4_OOP_example6.csv	08/01/2019 17:31	11.0	08/01/2019 17:34	14.0	Manual
-   7	  315660712     Ex4_OOP_example7.csv	08/01/2019 17:39	70.2	08/01/2019 17:44	68.4	Manual
-   8	  315660712     Ex4_OOP_example8.csv	08/01/2019 17:46	61.8	08/01/2019 17:50	31.1	Manual
-   9	  315660712     Ex4_OOP_example9.csv	08/01/2019 17:57	54.6	08/01/2019 18:05	40.3	Manual
+   2	  315660712	Ex4_OOP_example2.csv	08/01/2019 17:06	72.0	13/01/2019 17:09	71.6	Manual
+   3	  315660712     Ex4_OOP_example3.csv	08/01/2019 17:11	63.8	13/01/2019 17:15	61.2	Manual
+   4	  315660712     Ex4_OOP_example4.csv	08/01/2019 17:16	74.0	13/01/2019 17:19	81.2	Manual
+   5	  315660712     Ex4_OOP_example5.csv	08/01/2019 17:22	74.5	13/01/2019 17:27	81.2	Manual
+   6	  315660712     Ex4_OOP_example6.csv	08/01/2019 17:31	11.0	13/01/2019 17:34	14.0	Manual
+   7	  315660712     Ex4_OOP_example7.csv	08/01/2019 17:39	70.2	13/01/2019 17:44	68.4	Manual
+   8	  315660712     Ex4_OOP_example8.csv	08/01/2019 17:46	61.8	13/01/2019 17:50	31.1	Manual
+   9	  315660712     Ex4_OOP_example9.csv	08/01/2019 17:57	54.6	13/01/2019 18:05	40.3	Manual
 ```
 
