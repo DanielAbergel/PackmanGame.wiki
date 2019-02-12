@@ -26,3 +26,5 @@ Make an average and compare results
    9	  315660712     Ex4_OOP_example9.csv	08/01/2019 17:57	54.6	13/01/2019 18:05	40.3	Manual
 ```
 
+ #### ClassDiagram
+![software component diagram](https://user-images.githubusercontent.com/44754325/50836257-71973080-1361-11e9-843d-9ed415a7d98b.png)
